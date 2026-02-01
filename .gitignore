@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# ROS Build
+build/
+devel/
+logs/
+.catkin_workspace
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TensorRT Engine (large binary - optional to exclude)
+# scripts/best.engine
+
+# OS
+.DS_Store
+Thumbs.db

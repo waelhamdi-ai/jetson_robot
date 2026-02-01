@@ -1,0 +1,8 @@
+<launch>
+    <node name="camera_node" pkg="jetson_robot" type="camera_node.py" output="screen" />
+
+    <node name="brain_node" pkg="jetson_robot" type="brain_node.py" output="screen" />
+
+    <node name="motor_node" pkg="jetson_robot" type="motor_node.py" output="screen" />
+</launch>
+
